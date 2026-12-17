@@ -1,6 +1,24 @@
 {
   "videos": [
     {
+      "title": "Brandon and Juliana Forgione - Wedding Ceremony Film",
+      "description": "Their cinematic wedding film",
+      "youtubeCode": "2E3RkHWYmlQ",
+      "youtubeThumbnailCode": "",
+      "date": "September, 2026",
+      "location": "United States",
+      "isPlaylist": false
+    },
+    {
+      "title": "Asher and Jayla Timmons - Wedding Film",
+      "description": "Their cinematic wedding film",
+      "youtubeCode": "4tHjwSxokCE",
+      "youtubeThumbnailCode": "",
+      "date": "July, 2026",
+      "location": "United States",
+      "isPlaylist": false
+    },
+    {
       "title": "The Give Water Project Documentary",
       "description": "The Give Water Project is a gospel-centered initiative that serves various unreached villages around India and Nepal to provide clean drinking water through the construction of water wells.  This effort protects marginalized, low-caste people groups from water-borne illnesses and restores their hope in the name of Jesus.  This initiative creates opportunities to plant churches and make disciples of Jesus Christ in these remote areas. I had the privilege of traveling to many of these villages, speaking with individuals who have been both physically and spiritually impacted from these water wells, recording their testimonies, and creating this documentary to share how this ministry is advancing the great commission.",
       "youtubeCode": "T2pCd1mDOfg",
@@ -37,12 +55,13 @@
       "isPlaylist": false
     },
     {
-      "title": "Streets of India and COI",
-      "description": "T﻿hrough the partnership of Streets of India non-profit (located in Spain) and Cooperative Outreach of India, this education center was birthed to provide hope, light and opportunities to the children of India.  I was given the opportunity to create and speak in this video, sharing the impact this project from Streets of India has had on this community, with a call to action on how more support can help deepen the impact of this project and reach more children.",
-      "youtubeCode": "vK6lUw-j6vA",
+      "title": "Lifehouse Church Service Countdown Video",
+      "description": "A cinematic countdown video for",
+      "youtubeCode": "fn6mkvrDQMU",
       "youtubeThumbnailCode": "",
-      "date": "September 2024",
-      "location": "Delhi, India"
+      "date": "Oct, 2025",
+      "location": "Middletown, DE",
+      "isPlaylist": false
     },
     {
       "title": "Stories of Hope - LifeHouse Church",
@@ -50,7 +69,7 @@
       "youtubeCode": "hZJokAMxHjs",
       "youtubeThumbnailCode": "",
       "date": "December, 2024",
-      "location": "United States",
+      "location": "Middletown, DE",
       "isPlaylist": false
     },
     {
