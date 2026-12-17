@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "title": "Software Developer",
+      "position": "SIL Global",
+      "timeFrame": "Febuary 2025 - Present",
+      "isPresent": true,
+      "points": [
+        {
+          "content": "Work with a global team of software and web developers to design, develop, and maintain web applications and automated workflows. Contribute to full-stack development, frontend design, system integrations, and process automation, collaborating across teams to build solutions that support SIL’s global operations and technology initiatives."
+        }
+      ]
+    },
+    {
       "title": "Lead Web Developer",
       "position": "Saltshaker Systems",
       "timeFrame": "March 2022 - December 2023",
